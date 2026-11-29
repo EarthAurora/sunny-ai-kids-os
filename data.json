@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T07:38:51.793Z",
+  "fetchedAt": "2026-11-29T20:39:27.284Z",
   "source": {
     "name": "Hong Kong Observatory current weather report via DATA.GOV.HK",
     "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en",
@@ -9,13 +9,11 @@
     "clientFrequency": "One API request every six hours"
   },
   "weather": {
-    "temperature": 23,
+    "temperature": 21,
     "temperatureUnit": "°C",
-    "humidity": 52,
+    "humidity": 69,
     "humidityUnit": "%",
-    "observedAt": "2026-11-29T15:00:00+08:00",
-    "warnings": [
-      "The Fire Danger Warning is Red and the fire risk is extreme."
-    ]
+    "observedAt": "2026-11-30T04:00:00+08:00",
+    "warnings": []
   }
 }
