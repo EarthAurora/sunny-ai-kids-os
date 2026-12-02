@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T02:28:56.990Z",
+  "fetchedAt": "2026-12-02T02:55:10.972Z",
   "source": {
     "name": "Hong Kong Observatory current weather report via DATA.GOV.HK",
     "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en",
@@ -9,11 +9,11 @@
     "clientFrequency": "One API request every six hours"
   },
   "weather": {
-    "temperature": 23,
+    "temperature": 24,
     "temperatureUnit": "°C",
-    "humidity": 75,
+    "humidity": 74,
     "humidityUnit": "%",
-    "observedAt": "2026-12-01T10:00:00+08:00",
+    "observedAt": "2026-12-02T10:00:00+08:00",
     "warnings": []
   }
 }
