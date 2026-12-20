@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:33:06.918Z",
+  "fetchedAt": "2026-12-20T21:44:13.039Z",
   "source": {
     "name": "Hong Kong Observatory current weather report via DATA.GOV.HK",
     "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en",
@@ -9,15 +9,14 @@
     "clientFrequency": "One API request every six hours"
   },
   "weather": {
-    "temperature": 11,
+    "temperature": 10,
     "temperatureUnit": "°C",
-    "humidity": 63,
+    "humidity": 71,
     "humidityUnit": "%",
-    "observedAt": "2026-12-20T20:00:00+08:00",
+    "observedAt": "2026-12-21T05:00:00+08:00",
     "warnings": [
       "The Strong Monsoon Signal has been issued.",
       "The Frost Warning has been issued.",
-      "The Fire Danger Warning is Yellow and the fire risk is high.",
       "The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm."
     ]
   }
