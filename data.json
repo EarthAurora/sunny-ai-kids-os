@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T06:42:57.131Z",
+  "fetchedAt": "2026-12-31T19:57:14.259Z",
   "source": {
     "name": "Hong Kong Observatory current weather report via DATA.GOV.HK",
     "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en",
@@ -9,11 +9,13 @@
     "clientFrequency": "One API request every six hours"
   },
   "weather": {
-    "temperature": 23,
+    "temperature": 19,
     "temperatureUnit": "°C",
-    "humidity": 82,
+    "humidity": 61,
     "humidityUnit": "%",
-    "observedAt": "2026-12-31T14:00:00+08:00",
-    "warnings": []
+    "observedAt": "2027-01-01T03:00:00+08:00",
+    "warnings": [
+      "The Strong Monsoon Signal was issued at 3:45 a.m."
+    ]
   }
 }
