@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T07:10:03.288Z",
+  "fetchedAt": "2027-01-01T19:58:43.907Z",
   "source": {
     "name": "Hong Kong Observatory current weather report via DATA.GOV.HK",
     "url": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=en",
@@ -9,11 +9,11 @@
     "clientFrequency": "One API request every six hours"
   },
   "weather": {
-    "temperature": 17,
+    "temperature": 16,
     "temperatureUnit": "°C",
-    "humidity": 53,
+    "humidity": 52,
     "humidityUnit": "%",
-    "observedAt": "2027-01-01T15:00:00+08:00",
+    "observedAt": "2027-01-02T03:00:00+08:00",
     "warnings": [
       "The Fire Danger Warning is Red and the fire risk is extreme."
     ]
